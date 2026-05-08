@@ -1,0 +1,121 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+   display : flex;
+   justify-content: space-around; 
+   padding-top: 20px;
+   background-color: aqua;
+   border-radius: 25px;
+}
+.nav-links{
+    display: flex;
+    gap: 20px;
+
+    list-style: none;
+    
+}
+
+ .nav-links  a{
+    text-decoration: none;
+    color: white;
+ }  
+
+.nav-links li:hover{
+    curser: pointer;
+    border-bottom: 1px solid yellow;
+}
+.btn1, .btn2{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+
+}  
+.footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color:blueviolet;
+} 
+.hero-banner {
+    width: 100%;
+    height:100%;
+    display: flex;
+    padding: 20px 0;
+    justify-content: space-evenly;
+    
+}
+.hero-image{
+    width: 40%;
+    height: 50%;
+}
+.hero-content{
+    width:40%;
+    height:50%;
+    animation:slideright 1s ease;
+    animation-name: 0.2s;
+
+}
+.hero-content h1{
+    font-size: 40px;
+    font-weight: bold;
+    
+}
+.hero-content button{
+    background-color:brown;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+}
+.hero-image img{
+    width: 100%;
+    height:100%;
+    object-fit: fill;
+    animation:slideleft 1s ease;
+    animation-name: 0.2s;
+
+}
+@keyframes slideright{
+    from{
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes slideleft{
+    from{
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.card-box{
+    display: flex;
+    justify-content:space-around;
+    padding-bottom: 20px;
+}
+.boxes{
+    width: 300px;
+    height: 300px;
+    border: 1px solid;
+    border-radius: 10px;
+
+    
+}
+.boxes img{
+    width: 100%;
+    height: 50%;
+    object-fit: fill;
+}
+
